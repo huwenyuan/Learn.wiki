@@ -46,3 +46,6 @@ popular geospatial vector data format for GIS software
 develped and regulated by MapInfo Corporation (proprietary format)
 ThailandBMA uses TAB format, character encoding format (TIS-620, https://en.wikipedia.org/wiki/Thai_Industrial_Standard_620-2533)
 Convertion from TIS-620 to UTF-8: thaiconv (www.lyndonhill.com/Projects/thaiconv.html)
+
+
+####Error: "form too big" error when submit too large style file

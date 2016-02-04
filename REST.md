@@ -75,4 +75,13 @@ REST要满足的一个非常重要的架构约束就是**“分层系统”（La
 
 Http协议工作组：https://httpwg.github.io/
 
+-----------
+
 ###3. 虚拟研讨会：如何设计好的RESTful API？
+作者 马国耀 发布于 2013年7月26日, url: [here] (http://www.infoq.com/cn/articles/how-to-design-a-good-restful-api)
+
+对客户端做身份认证，有几种常见的做法：
+
+1. 在请求中加签名参数
+2. 使用标准的HTTP身份认证机制
+3. 使用OAuth协议做身份认证

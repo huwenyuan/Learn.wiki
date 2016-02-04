@@ -90,3 +90,5 @@ REST开发框架：
 * Java：
   * 支持JAX-RS规范的Jersey、RESTEasy、Restlet、Apache CXF
   * 不支持JAX-RS规范的Spring MVC等等
+* Scala：
+  * Spray

@@ -1,6 +1,6 @@
 ##Articles
 ###1. InfoQ: 理解本真的REST架构风格
-url: [here] (http://www.infoq.com/cn/articles/understanding-restful-style)
+作者 李锟 发布于 2013年8月26日， url: [here] (http://www.infoq.com/cn/articles/understanding-restful-style)
 
 **Web的技术架构包括了四个基石：**
 * URI

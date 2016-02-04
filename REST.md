@@ -1,5 +1,5 @@
 ##Articles
-###InfoQ: 理解本真的REST架构风格
+###1. InfoQ: 理解本真的REST架构风格
 url: [here] (http://www.infoq.com/cn/articles/understanding-restful-style)
 
 **Web的技术架构包括了四个基石：**
@@ -47,11 +47,28 @@ REST架构风格最重要的架构约束有6个：
 * 分布式对象（Distributed Objects，简称DO）
 
   架构实例有CORBA/RMI/EJB/DCOM/.NET Remoting等等
-
 * 远程过程调用（Remote Procedure Call，简称RPC）
 
   架构实例有SOAP/XML-RPC/Hessian/Flash AMF/DWR等等
-
 * 表述性状态转移（Representational State Transfer，简称REST）
 
   架构实例有HTTP/WebDAV
+
+REST风格的架构所具有的6个的**主要特征**：
+* 面向资源（Resource Oriented）
+* 可寻址（Addressability）
+* 连通性（Connectedness）
+* 无状态（Statelessness）
+* 统一接口（Uniform Interface）
+* 超文本驱动（Hypertext Driven）
+
+-------------
+
+###2. Roy Fielding谈Google SPDY协议
+作者 李锟 发布于 2012年7月2日, url: [here] (http://www.infoq.com/cn/news/2012/07/roy-on-google-spdy)
+
+**Google SPDY协议：强制使用SSL**
+
+REST要满足的一个非常重要的架构约束就是**“分层系统”（Layered System）**。HTTP/1.1协议为何如此设计，背后的指导原理正是REST。HTTP/1.1协议有一个很重要的目标就是支持分层系统的架构设计（常见的分层系统例如分层的缓存、分层的代理服务器、分层的防火墙等等）。分层系统要求整个系统实现**统一接口，保持HTTP消息的语义对于中间组件具有可见性**。
+
+而SPDY协议因为强制使用SSL，**只支持端到端（User Agent到Origin Server）的密钥协商和通信**，将参与到HTTP通信链路之中的其他中间组件（缓存、代理服务器、防火墙等等）完全排除，因此无法满足“分层系统”的架构约束。

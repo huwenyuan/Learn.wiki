@@ -85,3 +85,8 @@ Http协议工作组：https://httpwg.github.io/
 1. 在请求中加签名参数
 2. 使用标准的HTTP身份认证机制
 3. 使用OAuth协议做身份认证
+
+REST开发框架：
+* Java：
+  * 支持JAX-RS规范的Jersey、RESTEasy、Restlet、Apache CXF
+  * 不支持JAX-RS规范的Spring MVC等等

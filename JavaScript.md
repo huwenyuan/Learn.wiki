@@ -1,5 +1,4 @@
-###Function definition:
------------
+####Function definition:
 **1. use var**
 ```javascript
     var x = function() {
@@ -12,9 +11,8 @@
       console.log("y");
     }
 ```
-
-###Closure
 ----------
+####Closure
 ```Javascript
 function sandwichMaker() {
   var magicIngredient = "peanut butter";

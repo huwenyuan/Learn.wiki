@@ -220,3 +220,8 @@
 ###31. 
 **Hardware Required**
 * Arduino or Genuino Board
+
+##Arduino Controller Manufacturer:
+* [OpenJumper] (http://openjumper.cn/)
+* [SeeedStudio] (http://www.seeedstudio.com/)
+* [DFrobot] (http://www.dfrobot.com.cn/)

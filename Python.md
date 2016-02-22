@@ -7,4 +7,7 @@ Learn Python at [CodeCademy] (https://www.codecademy.com)
 * Convert other to String: str()
 * Cannot concat String and number, should use str() convert number to String then use + to concat
 * format print: pring "something %s, other thing %s" % (xyz, abc)
-
+* use "\" to combine lines
+* Import **datetime** library: `from datetime import datetime`
+* Boolean operators privileges: not > and > or.
+* Input from keyboard: raw_input()

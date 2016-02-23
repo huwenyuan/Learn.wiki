@@ -29,8 +29,10 @@ button.addActionListener(event -> System.out.println("button clicked"));
   Arguments: (T, T), Returns: T  
 
 ##Streams
+*A* ***Stream*** *is a tool for building up complex operations on collections using a functional approach.*
+
 ####Counting Example
-**Old 1**
+**Old 1**: use for loop
 ```Java
 int count = 0;
 for (Artist artist : allArtists) {
@@ -40,7 +42,7 @@ for (Artist artist : allArtists) {
 }
 ```
 
-**Old 2**: use iterator
+**Old 2**: use (*external*) iterator
 ```Java
 int count = 0;
 Iterator<Artist> iterator = allArtists.iterator();
@@ -52,7 +54,11 @@ while (iterator.hasNext()) {
 }
 ```
 
-**New**: use internal iteration
+**New**: use *internal* iteration
 ```Java
 long count = allArtists.stream().filter(artist -> artist.isFrom("London")).count();
 ```
+
+The `Stream` object does not return a new collection - it's a **recipe** for creating a new collection.  
+Methods such as `filter` that build up the Stream recipe are ***lazy***.  
+Methods such as `count` that generate a final value out of the `Stream` sequence are ***eager***.

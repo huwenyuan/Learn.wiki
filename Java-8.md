@@ -79,5 +79,6 @@ List<String> collected = Stream.of("a", "b", "c").collect(Collectors.toList());
 * `map`  
 If you've got a function that converts a value of one type into another, `map` lets you apply this function to a stream of values, producing **another stream** of the new values. Example:  
 ```Java
-List<String> collected = Stream.of("a", "b", "hello").map(string -> string.toUpperCase()).collect(toList());
+List<String> collected = Stream.of("a", "b", "hello")
+                               .map(string -> string.toUpperCase()).collect(toList());
 ```  

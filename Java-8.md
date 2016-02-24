@@ -54,11 +54,25 @@ while (iterator.hasNext()) {
 }
 ```
 
+**Why it's called external iterator?**  
+**A: because in each iteration, the item is return back and did operation outside of collection.**
+
 **New**: use *internal* iteration
 ```Java
 long count = allArtists.stream().filter(artist -> artist.isFrom("London")).count();
 ```
 
+**Why this is internal iteration?**  
+**A: because it passes function into the stream and do operation inside stream.**
+
 The `Stream` object does not return a new collection - it's a **recipe** for creating a new collection.  
 Methods such as `filter` that build up the Stream recipe are ***lazy***.  
 Methods such as `count` that generate a final value out of the `Stream` sequence are ***eager***.
+
+###Common Stream Operations
+* `collect(toList())`  
+`collect(toList())` is an ***eager*** operation that generates a list from the values in a `Stream`. Example:  
+`List<String> collected = Stream.of("a", "b", "c").collect(Collectors.toList());`  
+* `map`  
+If you've got a function that converts a value of one type into another, `map` lets you apply this function to a stream of values, producing **another stream** of the new values. Example:  
+`List<String> collected = Stream.of("a", "b", "hello").map(string -> string.toUpperCase()).collect(toList())`  

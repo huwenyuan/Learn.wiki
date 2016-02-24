@@ -82,3 +82,11 @@ If you've got a function that converts a value of one type into another, `map` l
 List<String> collected = Stream.of("a", "b", "hello")
                                .map(string -> string.toUpperCase()).collect(toList());
 ```  
+
+* `filter`  
+Any time you're looping over some data and checking each element, you might want to think about using the new `filter` method on `Stream`. Example:
+```Java
+List<String> beginningWithNumbers = Stream.of("a", "1abc", "abc1")
+                                          .filter(value -> isDigit(value.charAt(0)))
+                                          .collect(toList());
+```

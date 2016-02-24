@@ -72,7 +72,12 @@ Methods such as `count` that generate a final value out of the `Stream` sequence
 ###Common Stream Operations
 * `collect(toList())`  
 `collect(toList())` is an ***eager*** operation that generates a list from the values in a `Stream`. Example:  
-`List<String> collected = Stream.of("a", "b", "c").collect(Collectors.toList());`  
+```Java
+List<String> collected = Stream.of("a", "b", "c").collect(Collectors.toList());
+```  
+
 * `map`  
 If you've got a function that converts a value of one type into another, `map` lets you apply this function to a stream of values, producing **another stream** of the new values. Example:  
-`List<String> collected = Stream.of("a", "b", "hello").map(string -> string.toUpperCase()).collect(toList())`  
+```Java
+List<String> collected = Stream.of("a", "b", "hello").map(string -> string.toUpperCase()).collect(toList());
+```  

@@ -90,3 +90,11 @@ List<String> beginningWithNumbers = Stream.of("a", "1abc", "abc1")
                                           .filter(value -> isDigit(value.charAt(0)))
                                           .collect(toList());
 ```
+
+* `flatMap`  
+`flatMap` lets you replace a value with a `Stream` and concatenates all streams together. Example:  
+```Java
+List<Integer> together = Stream.of(asList(1, 2), asList(3, 4))
+                               .flatMap(numbers -> numbers.stream())
+                               .collect(toList());
+```

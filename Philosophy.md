@@ -69,6 +69,14 @@ At the beginning of the Renaissance, the European church was in turmoil, experie
 Eventually, this erosion of the church’s control over people’s ability to reason matters of religion for themselves exploded with the invention of the printing press. This resulted in the social and political movements known as the Protestant Reformation and the Counter-reformation, both of which proposed huge changes to the church at a fundamental level.
 
 
+##Philosophy of Nicholas of Cusa
+15th-century German philosopher, mathematician, and man of the church Nicholas of Cusa is also known as Nicholas Cusanas and Nicholas of Kues. After becoming a doctor of canon law, Nicholas became involved in the politics of European Catholicism, eventually being made a cardinal and a Prince-Bishop in the church. Although never specifically considered heretical, his teachings were some of the first to influence the humanist ideals of the Reformation. Nicholas argued that the church needed reform because it and its members, even the Pope, had become distant from the role left by St. Peter.
+
+Nicholas’ mystical Christian philosophy included the idea that people could not know God through their normal minds without first teaching themselves “learned ignorance.” He believed that because humans are finite creations and God is infinite, people must attempt to understand the limits between themselves and God, knowing that their ignorance is “learned.”  In addition to his theology, Nicholas was a skilled natural scientist, mathematician, and botanist. He wrote over 100 books on a variety of topics, many of which were centuries ahead of their time. In order to demonstrate the limitlessness of God, he included geometric exercises and word problems in his treatise Learned Ignorance.
+
+The latter half of Nicholas’ life was heavily involved in the politics of contemporary Europe, including the **dominion** (主权;支配;领土) of the church over princes and other rulers who were thought to be in power because of divine right. Nicholas proposed that both the Holy Roman Empire and the church needed reform, but he gave the church ultimate authority in the interpretation of scripture and Christian doctrine. He was one of the first to attempt to harmonize the relationship between political and church leaders, making his text The Catholic Concordance one of the most important texts of the next two centuries.
+
+
 ##Philosophy of Giordano Bruno
 Born Filippo Bruno, the 16th-century Dominican monk known as Giordano Bruno was a **martyr** (殉教者;牺牲者) burned at the stake. Declared a heretic and condemned by the Italian Inquisition, Bruno’s writings and philosophies certainly contributed to his death, though no one can be sure which of them was truly responsible. He is famous for defending the **heliocentric** view put forth by Copernicus, although he had several points of the theory incorrect and was obviously not as skilled in astronomy as he was in other subjects.
 

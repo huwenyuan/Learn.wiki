@@ -1,7 +1,8 @@
 #####$ Dependency Injection:
 * Spring
 * Guice
-* Dagger 2
+* [Dagger 2] (http://google.github.io/dagger/):  
+ built on standard `javax.inject` annotations ([JSR 330] (https://jcp.org/en/jsr/detail?id=330))
 
 -------------
 #####$ Hugo

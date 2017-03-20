@@ -12,4 +12,4 @@ Learn Python at [CodeCademy](https://www.codecademy.com)
 * Boolean operators privileges: not > and > or.
 * Input from keyboard: `raw_input()`
 
-Learn [Google Python Document](https://developers.google.com/edu/python/strings)
+Learn [Google Python Class](https://developers.google.com/edu/python/)

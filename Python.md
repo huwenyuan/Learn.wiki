@@ -1,4 +1,4 @@
-Learn Python at [CodeCademy] (https://www.codecademy.com)
+Learn Python at [CodeCademy](https://www.codecademy.com)
 
 * No need ";" at the end of line
 * function body need to be indented.
@@ -11,3 +11,5 @@ Learn Python at [CodeCademy] (https://www.codecademy.com)
 * Import **datetime** library: `from datetime import datetime`
 * Boolean operators privileges: not > and > or.
 * Input from keyboard: `raw_input()`
+
+Learn [Google Python Document](https://developers.google.com/edu/python/strings)

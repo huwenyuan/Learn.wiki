@@ -43,3 +43,39 @@ Will have exception at:
 ```
 
 ### $ JMX
+#### Standard MBean
+##### >MBean Interface
+By convention, an MBean interface takes the name of the Java class that implements it, with the suffix MBean added. Example in CAD:
+```java
+    public interface JmxMapMBean {
+    }
+```
+##### >MBean Implementation
+Example in CAD:
+```java
+    public class jmxMap implements JmxMapMBean {
+    }
+```
+##### >Creating a JMX Agent to Manage a Resource
+```java
+    MBeanServer mbs = ManagementFactory.getPlatformMBeanServer();
+    objName = new ObjectName(roleTypeMapMbeanName);
+    mbean = new JmxMap(roleTypeMap);
+    mbs.registerMBean(mbean, objName);
+```
+##### >Creating an RMI Connector Client
+```java
+    // create JMX connector
+    JMXServiceURL url = new JMXServiceURL(jmxServiceURL);
+    JMXConnector jmxConn = JMXConnectorFactory.newJMXConnector(url, null);
+    // connect to JMX
+    jmxConn.connect();
+    // get MBean connection if JMX is connected
+    MBeanServerConnection mbeanConn = jmxConn.getMBeanServerConnection();
+```
+##### >Performing Operations on Remote MBeans via Proxies
+```java
+    // Get a MBean proxy for JmxMapMBean interface
+    ObjectName nameObj = new ObjectName(mbeanName);
+    proxy = JMX.newMBeanProxy(mbeanConn, nameObj, JmxMapMBean.class);
+```

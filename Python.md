@@ -1,5 +1,3 @@
-Learn Python at [CodeCademy](https://www.codecademy.com)
-
 * No need ";" at the end of line
 * function body need to be indented.
 * String functions: `upper()`, `lower()`
@@ -12,4 +10,13 @@ Learn Python at [CodeCademy](https://www.codecademy.com)
 * Boolean operators privileges: not > and > or.
 * Input from keyboard: `raw_input()`
 
-Learn [Google Python Class](https://developers.google.com/edu/python/) on [YouTube](https://www.youtube.com/playlist?list=PLfZeRfzhgQzTMgwFVezQbnpc1ck0I6CQl)
+### Convert between list and string:
+**# from string to list**
+
+    list('bird') => ['b', 'i', 'r', 'd']
+
+**# from list to string**
+
+    ''.join(['b', 'i', 'r', 'd'] => 'bird'
+
+

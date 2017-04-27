@@ -1,25 +1,10 @@
-##Lambda Expressions
-####Swing button click function
-**Old**
-```Java
-button.addActionListener(new ActionListener() {  
-  public void actionPerformed(ActionEvent event) {
-    System.out.println("button clicked");
-  }
-});
-```
-
-**Lambda**
-```Java
-button.addActionListener(event -> System.out.println("button clicked"));
-```
-
-####Import functional interfaces in Java
-* `Predicate<T>`:  
+## Lambda Expressions
+### Pre-built functional interfaces in Java
+* **`Predicate<T>`**:  (also: **`BiPredicate<T,U>`**, **`DoublePredicate`**, **`IntPredicate`**, **`LongPredicate`**)  
   Arguments: T, Returns: boolean  
-* `Consumer<T>`:  
+* **`Consumer<T>`**:  (also: **`BiConsumer<T,U>`**, **`DoubleConsumer`**, **`IntConsumer`**, **`LongConsumer`**, **`ObjDoubleConsumer<T>`**, **`ObjIntConsumer<T>`**, **`ObjLongConsumer`**)  
   Arguments: T, Returns: void  
-* `Function<T,R>`:  
+* **`Function<T,R>`**: (also: **`DoubleFunction<R>`**, **`DoubleToIntFunction`**, **`DoubleToLongFunction`**, **`IntFunction<R>`**, **`IntToDoubleFunction`**, **`IntToLongFunction`**, **`LongFunction<R>`** ,**`LongToDoubleFunction`**, **`LongToIntFunction`**, **`ToDoubleBiFunction<T,U>`**, **`ToDoubleFunction<T>`**, **`ToIntBiFunction<T,U>`**, **`ToIntFunction<T>`**, **`ToLongBiFunction<T,U>`**, **`ToLongFunction<T>`**)  
   Arguments: T, Returns: R  
 * `Supplier<T>`:  
   Arguments: None, Returns: T   

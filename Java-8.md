@@ -1,19 +1,91 @@
-## Lambda Expressions
-### Pre-built functional interfaces in Java
-* **`Predicate<T>`**:  (also: **`BiPredicate<T,U>`**, **`DoublePredicate`**, **`IntPredicate`**, **`LongPredicate`**)  
-  Arguments: T, Returns: boolean  
-* **`Consumer<T>`**:  (also: **`BiConsumer<T,U>`**, **`DoubleConsumer`**, **`IntConsumer`**, **`LongConsumer`**, **`ObjDoubleConsumer<T>`**, **`ObjIntConsumer<T>`**, **`ObjLongConsumer`**)  
+# Lambda Expressions
+## Pre-built functional interfaces
+### Predicate group: all return boolean
+#### *Single Argument*:
+* **`Predicate<T>`**:  
+  Arguments: T, Returns: boolean
+* **`DoublePredicate`**:  
+  Arguments: Double, Returns: boolean
+* **`IntPredicate`**:  
+  Arguments: Integer, Returns: boolean
+* **`LongPredicate`**:  
+  Arguments: Long, Returns: boolean
+#### *Two Arguments*:
+* **`BiPredicate<T,U>`**:  
+  Arguments: T, U, Returns: boolean
+-------------------------------
+
+### Consumer Group: all return void  
+#### *Single Argument*:
+* **`Consumer<T>`**:  
   Arguments: T, Returns: void  
-* **`Function<T,R>`**: (also: **`DoubleFunction<R>`**, **`DoubleToIntFunction`**, **`DoubleToLongFunction`**, **`IntFunction<R>`**, **`IntToDoubleFunction`**, **`IntToLongFunction`**, **`LongFunction<R>`** ,**`LongToDoubleFunction`**, **`LongToIntFunction`**, **`ToDoubleBiFunction<T,U>`**, **`ToDoubleFunction<T>`**, **`ToIntBiFunction<T,U>`**, **`ToIntFunction<T>`**, **`ToLongBiFunction<T,U>`**, **`ToLongFunction<T>`**)  
+* **`DoubleConsumer`**:  
+  Arguments: Double, Returns: void  
+* **`IntConsumer`**:  
+  Arguments: Integer, Returns: void  
+* **`LongConsumer`**:  
+  Arguments: Long, Returns: void  
+#### *Two Arguments*:
+* **`BiConsumer<T,U>`**:  
+  Arguments: T, U, Returns: void  
+* **`ObjDoubleConsumer<T>`**:  
+  Arguments: Object, Double, Returns: void  
+* **`ObjIntConsumer<T>`**:  
+  Arguments: Object, Integer, Returns: void  
+* **`ObjLongConsumer<T>`**:  
+  Arguments: Object, Long, Returns: void
+-------------------------------
+
+### Function group: Return general type
+#### *Single Argument*:
+* **`Function<T,R>`**:  
   Arguments: T, Returns: R  
-* `Supplier<T>`:  
-  Arguments: None, Returns: T   
-* `UnaryOperator<T>`:  
+* **`DoubleFunction<R>`**:  
+  Arguments: Double, Returns: R
+* **`DoubleToIntFunction`**:  
+  Arguments: Double, Returns: Integer  
+* **`DoubleToLongFunction`**:  
+  Arguments: Double, Returns: Long  
+* **`IntFunction<R>`**:  
+  Arguments: Integer, Returns: R  
+* **`IntToDoubleFunction`**:  
+  Arguments: Integer, Returns: Double  
+* **`IntToLongFunction`**:  
+  Arguments: Integer, Returns: Long  
+* **`LongFunction<R>`**:  
+  Arguments: Long, Returns: R  
+* **`LongToDoubleFunction`**:  
+  Arguments: Long, Returns: Double  
+* **`LongToIntFunction`**:  
+  Arguments: Long, Returns: Integer  
+* **`ToDoubleFunction<T>`**:  
+  Arguments: T, Returns: Double  
+* **`ToIntFunction<T>`**:  
+  Arguments: T, Returns: Integer  
+* **`ToLongFunction<T>`**:  
+  Arguments: T, Returns: Long  
+
+#### *Dual Arguments*:
+* **`ToDoubleBiFunction<T,U>`**:  
+  Arguments: T, U, Returns: Double  
+* **`ToIntBiFunction<T,U>`**:  
+  Arguments: T, U, Returns: Integer  
+* **`ToLongBiFunction<T,U>`**:  
+  Arguments: T, U, Returns: Long  
+-------------------------------
+
+### Supplier group: no argument
+* **`Supplier<T>`**:  
+  Arguments: None, Returns: T  
+-------------------------------
+
+### Unary & Binary: arguments and returns are same type
+* **`UnaryOperator<T>`**:  
   Arguments: T, Returns: T  
-* `BinaryOperator<T>`:  
+* **`BinaryOperator<T>`**:  
   Arguments: (T, T), Returns: T  
 
-##Streams
+# Streams
 *A* ***Stream*** *is a tool for building up complex operations on collections using a functional approach.*
 
 ####Counting Example
